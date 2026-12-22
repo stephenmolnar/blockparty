@@ -1,0 +1,5 @@
+.build/
+build/
+local.conf
+.DS_Store
+xcuserdata/

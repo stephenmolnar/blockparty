@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+xcuserdata/
+local.conf
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+*.sqlite*
+*.log
+.env*

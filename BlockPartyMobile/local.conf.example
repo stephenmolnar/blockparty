@@ -1,0 +1,10 @@
+# Copy to local.conf (gitignored) and fill in.
+
+# Required for a real iPhone: your Apple Developer team ID.
+DEVELOPMENT_TEAM=""
+
+# Must be unique to you.
+BUNDLE_ID="com.example.blockpartymobile"
+
+# Optional profile server. Leave empty; the You tab stays hidden.
+SOCIAL_API=""

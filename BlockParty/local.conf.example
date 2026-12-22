@@ -1,0 +1,14 @@
+# Copy to local.conf (gitignored) and fill in.
+
+# Reverse-DNS ID for your build. Must match the app entry in Vault's inventory.
+BUNDLE_ID="com.example.blockparty"
+
+# A name from `security find-identity -v -p codesigning`, from the same team that
+# signed your Vault. Empty = ad-hoc: the app runs, but Vault won't talk to it.
+SIGN_IDENTITY=""
+
+# Your Vault's bundle ID.
+VAULT_BUNDLE_ID="com.example.vault"
+
+# 0 = don't install the 6 AM daily update.
+DAILY_UPDATE=1
